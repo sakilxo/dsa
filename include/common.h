@@ -5,6 +5,10 @@
 #include <stdbool.h>
 #include <stddef.h>
 
+#define MIN(a, b) ((a) < (b) ? (a) : (b))
+#define MAX(a, b) ((a) > (b) ? (a) : (b))
+#define ARRAY_LEN(a) (sizeof(a) / sizeof((a)[0]))
+
 typedef int (*cmp_fn)(const void *a, const void *b);
 typedef void (*free_fn)(void *data);
 typedef void (*print_fn)(const void *data);
