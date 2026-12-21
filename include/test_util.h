@@ -29,7 +29,7 @@
 #define ASSERT_STR_EQ(a, b) do {                        \
     if (strcmp((a), (b)) != 0) {                        \
         fprintf(stderr, "FAIL %s: %d: %s" != "%s \n",   \
-             __FILE__, __LINE__, (a), (b));             \
+            __FILE__, __LINE__, (a), (b));              \
         exit(1);                                        \
     }                                                   \
 } while (0)
@@ -46,7 +46,7 @@
 #define TEST_DONE() do {                                        \
     if(dsa_outstanding() != 0) {                                \
         fprintf(stderr, "FAIL: %ld allocation(s) leaked \n",    \
-             dsa_outstanding());                                \
+            dsa_outstanding());                                 \
         return 1;                                               \
     }                                                           \
     return 0;                                                   \
